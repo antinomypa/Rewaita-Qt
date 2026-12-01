@@ -2,7 +2,7 @@
 Name=Rewaita Qt
 Comment=Change the look of GTK4 apps on Plasma
 Exec=rewaita-qt
-Icon=io.github.swordpuffin.rewaita-qt
+Icon=io.github.antinomypa.rewaita-qt
 Terminal=false
 Type=Application
 Categories=Qt;KDE;Utility;

@@ -9,7 +9,7 @@ description = "Qt/Plasma frontend for applying Rewaita themes to GTK4 applicatio
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "GPL-3.0-or-later" }
-authors = [{ name = "Nathan Perlman" }]
+authors = [{ name = "Antinomy" }]
 classifiers = [
     "Environment :: X11 Applications :: Qt",
     "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)",

@@ -172,11 +172,11 @@ python3 -m pip install --user .
 Install the desktop file and icon (user-level):
 
 ```bash
-install -Dm644 data/io.github.swordpuffin.rewaita-qt.desktop \
-  ~/.local/share/applications/io.github.swordpuffin.rewaita-qt.desktop
+install -Dm644 data/io.github.antinomypa.rewaita-qt.desktop \
+  ~/.local/share/applications/io.github.antinomypa.rewaita-qt.desktop
 
-install -Dm644 data/icons/hicolor/scalable/apps/io.github.swordpuffin.rewaita-qt.svg \
-  ~/.local/share/icons/hicolor/scalable/apps/io.github.swordpuffin.rewaita-qt.svg
+install -Dm644 data/icons/hicolor/scalable/apps/io.github.antinomypa.rewaita-qt.svg \
+  ~/.local/share/icons/hicolor/scalable/apps/io.github.antinomypa.rewaita-qt.svg
 
 update-desktop-database ~/.local/share/applications 2>/dev/null || true
 gtk-update-icon-cache ~/.local/share/icons/hicolor 2>/dev/null || true
@@ -214,10 +214,10 @@ The bundle is not tracked by git; build it locally:
 ./flatpak/build-source.sh
 
 flatpak run --command=flathub-build org.flatpak.Builder \
-  flatpak/io.github.swordpuffin.rewaita-qt.json
+  flatpak/io.github.antinomypa.rewaita-qt.json
 
 flatpak build-bundle repo rewaita-qt.flatpak \
-  io.github.swordpuffin.rewaita-qt
+  io.github.antinomypa.rewaita-qt
 ```
 
 Install and run:
@@ -227,7 +227,7 @@ flatpak install --user -y ./rewaita-qt.flatpak
 # System-wide alternative:
 # sudo flatpak install --system -y ./rewaita-qt.flatpak
 
-flatpak run io.github.swordpuffin.rewaita-qt
+flatpak run io.github.antinomypa.rewaita-qt
 ```
 
 See [`flatpak/README.md`](flatpak/README.md) for build details, the Flathub
@@ -254,7 +254,7 @@ remain writable.
 Preferences, theme symlinks and backups stay inside the Flatpak sandbox:
 
 ```text
-~/.var/app/io.github.swordpuffin.rewaita-qt/data/rewaita-qt/
+~/.var/app/io.github.antinomypa.rewaita-qt/data/rewaita-qt/
 ```
 
 The app also uses `--talk-name=ca.desrt.dconf` and a bundled dconf module for
@@ -274,9 +274,9 @@ rewaita-qt --background
 Flatpak equivalents:
 
 ```bash
-flatpak run io.github.swordpuffin.rewaita-qt --list
-flatpak run io.github.swordpuffin.rewaita-qt --theme=dracula
-flatpak run io.github.swordpuffin.rewaita-qt --background
+flatpak run io.github.antinomypa.rewaita-qt --list
+flatpak run io.github.antinomypa.rewaita-qt --theme=dracula
+flatpak run io.github.antinomypa.rewaita-qt --background
 ```
 
 Theme names follow the original Rewaita rules: emoji are removed, spaces become
@@ -345,7 +345,7 @@ settings changes should be restarted.
    the desktop light/dark setting. **Start at Login** is a separate option:
    - Source: the autostart entry uses the project `run.sh`.
    - pip install: it uses the `rewaita-qt` command.
-   - Flatpak: it uses `flatpak run io.github.swordpuffin.rewaita-qt`.
+   - Flatpak: it uses `flatpak run io.github.antinomypa.rewaita-qt`.
 6. Saved themes are re-applied when the app starts, so a theme that was
    overwritten while Rewaita was not running is restored.
 7. `gtk.css` is shared by several desktop tools. KDE's GTK settings module,
@@ -363,7 +363,7 @@ settings changes should be restarted.
 rewaita-qt/
 ├── data/                         # .desktop, AppStream metadata and install icon
 ├── flatpak/                      # Flatpak manifest and local build script
-│   ├── io.github.swordpuffin.rewaita-qt.json
+│   ├── io.github.antinomypa.rewaita-qt.json
 │   ├── build-source.sh
 │   ├── dconf-override.patch
 │   └── README.md
@@ -413,7 +413,7 @@ The original Rewaita theme engine and theme assets come from the upstream
 
 - Original project: [SwordPuffin/Rewaita](https://github.com/SwordPuffin/Rewaita)
 - Original author: Nathan Perlman
-- Qt / Plasma port: Rewaita Qt contributors, built with OpenCode + DeepSeek
+- Qt / Plasma port: Antinomy, built with OpenCode + DeepSeek
 - Bundled theme palette inspiration: the original Rewaita theme collection
 
 ---

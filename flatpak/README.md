@@ -19,7 +19,7 @@ flatpak remote-add --user --if-not-exists flathub \
 
 # Build and export to ./repo using the Flatpak Builder app
 flatpak run --command=flathub-build org.flatpak.Builder \
-  flatpak/io.github.swordpuffin.rewaita-qt.json
+  flatpak/io.github.antinomypa.rewaita-qt.json
 ```
 
 `flathub-build` creates `builddir/` and `repo/` in the current directory.
@@ -34,7 +34,7 @@ Create and install a redistributable bundle:
 ```bash
 flatpak build-bundle repo \
   rewaita-qt.flatpak \
-  io.github.swordpuffin.rewaita-qt
+  io.github.antinomypa.rewaita-qt
 
 flatpak install --user -y ./rewaita-qt.flatpak
 # 系统级安装（需要 root/polkit）：
@@ -46,15 +46,15 @@ Alternatively, add `repo/` as a local remote and install from it:
 ```bash
 flatpak --user remote-add --if-not-exists --no-gpg-verify \
   rewaita-local "file://$PWD/repo"
-flatpak install --user -y rewaita-local io.github.swordpuffin.rewaita-qt
+flatpak install --user -y rewaita-local io.github.antinomypa.rewaita-qt
 ```
 
 ## Run
 
 ```bash
-flatpak run io.github.swordpuffin.rewaita-qt
-flatpak run io.github.swordpuffin.rewaita-qt --list
-flatpak run io.github.swordpuffin.rewaita-qt --theme=dracula
+flatpak run io.github.antinomypa.rewaita-qt
+flatpak run io.github.antinomypa.rewaita-qt --list
+flatpak run io.github.antinomypa.rewaita-qt --theme=dracula
 ```
 
 ## Publish on Flathub
@@ -65,8 +65,8 @@ pinned git source:
 ```json
 {
     "type": "git",
-    "url": "https://github.com/SwordPuffin/Rewaita.git",
-    "tag": "v1.1.8c",
+    "url": "https://github.com/antinomypa/Rewaita-Qt.git",
+    "tag": "v0.1.0",
     "commit": "..."
 }
 ```
@@ -101,7 +101,7 @@ module for hot reload. Preferences, theme symlinks and backups stay in the
 Flatpak sandbox:
 
 ```text
-~/.var/app/io.github.swordpuffin.rewaita-qt/data/rewaita-qt/
+~/.var/app/io.github.antinomypa.rewaita-qt/data/rewaita-qt/
 ```
 
 ## Hot reload

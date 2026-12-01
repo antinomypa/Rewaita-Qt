@@ -174,10 +174,10 @@ def main(argv: list[str] | None = None) -> int:
     app = QApplication(sys.argv[:1])
     app.setApplicationName("Rewaita Qt")
     app.setApplicationVersion(__version__)
-    app.setOrganizationName("SwordPuffin")
+    app.setOrganizationName("Antinomy")
     app.setQuitOnLastWindowClosed(False)
     app.setWindowIcon(QIcon(str(ICON_PATH)))
-    QGuiApplication.setDesktopFileName("io.github.swordpuffin.rewaita-qt")
+    QGuiApplication.setDesktopFileName("io.github.antinomypa.rewaita-qt")
 
     # Inside Flatpak the Qt platform theme does not always pick up Plasma
     # palette changes. Use the host kdeglobals file so the app (and the line

@@ -168,7 +168,7 @@ def _is_flatpak() -> bool:
 
 def _launch_command() -> str:
     if _is_flatpak():
-        return "flatpak run io.github.swordpuffin.rewaita-qt"
+        return "flatpak run io.github.antinomypa.rewaita-qt"
     executable = shutil.which("rewaita-qt")
     if executable:
         return shlex.quote(executable)
@@ -200,7 +200,7 @@ def set_autostart(enabled: bool, background: bool = True) -> None:
         "Name=Rewaita Qt\n"
         "Comment=Keep GTK theme in sync with the desktop color scheme\n"
         f"Exec={_launch_command()}{background_arg}\n"
-        "Icon=io.github.swordpuffin.rewaita-qt\n"
+        "Icon=io.github.antinomypa.rewaita-qt\n"
         "Terminal=false\n"
         "X-GNOME-Autostart-enabled=true\n",
         encoding="utf-8",

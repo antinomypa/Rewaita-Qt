@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="desktop-application">
-  <id>io.github.swordpuffin.rewaita-qt</id>
+  <id>io.github.antinomypa.rewaita-qt</id>
   <name>Rewaita Qt</name>
   <summary>Theme GTK4 apps on Plasma</summary>
 
@@ -24,15 +24,15 @@
     </ul>
   </description>
 
-  <launchable type="desktop-id">io.github.swordpuffin.rewaita-qt.desktop</launchable>
-  <icon type="stock">io.github.swordpuffin.rewaita-qt</icon>
+  <launchable type="desktop-id">io.github.antinomypa.rewaita-qt.desktop</launchable>
+  <icon type="stock">io.github.antinomypa.rewaita-qt</icon>
 
-  <developer id="io.github.swordpuffin">
-    <name>Nathan Perlman</name>
+  <developer id="io.github.antinomypa">
+    <name>Antinomy</name>
   </developer>
 
-  <url type="homepage">https://github.com/SwordPuffin/Rewaita</url>
-  <url type="bugtracker">https://github.com/SwordPuffin/Rewaita/issues</url>
+  <url type="homepage">https://github.com/antinomypa/Rewaita-Qt</url>
+  <url type="bugtracker">https://github.com/antinomypa/Rewaita-Qt/issues</url>
 
   <categories>
     <category>Utility</category>
