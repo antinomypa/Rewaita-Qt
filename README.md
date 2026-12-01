@@ -426,5 +426,3 @@ Foundation, either version 3 of the License, or (at your option) any later
 version.
 
 SPDX-License-Identifier: GPL-3.0-or-later
-
-See [`COPYING`](COPYING) for the full license text.
