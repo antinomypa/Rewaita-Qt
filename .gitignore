@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.flatpak-builder/
+builddir/
+repo/
+*.flatpak
+flatpak/rewaita-qt-source.tar.gz

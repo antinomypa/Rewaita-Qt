@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Rewaita Qt
+Comment=Change the look of GTK4 apps on Plasma
+Exec=rewaita-qt
+Icon=io.github.swordpuffin.rewaita-qt
+Terminal=false
+Type=Application
+Categories=Qt;KDE;Utility;
+Keywords=gtk;theme;plasma;kde;adwaita;accent;
+StartupNotify=true

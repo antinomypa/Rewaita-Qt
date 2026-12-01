@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Breeze Subtle Drop Shadow -->
+    <filter id="breezeShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#1d1f21" flood-opacity="0.32"/>
+    </filter>
+    <filter id="swatchShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.2" flood-color="#1d1f21" flood-opacity="0.22"/>
+    </filter>
+
+    <!-- Breeze Window Clip -->
+    <clipPath id="windowClip">
+      <rect x="14" y="40" width="100" height="74" rx="5" ry="5"/>
+    </clipPath>
+
+    <!-- Left Light Mode Clip -->
+    <clipPath id="lightClip">
+      <rect x="14" y="40" width="50" height="74"/>
+    </clipPath>
+
+    <!-- Right Dark Mode Clip -->
+    <clipPath id="darkClip">
+      <rect x="64" y="40" width="50" height="74"/>
+    </clipPath>
+
+    <!-- Breeze Paper-fold Long Shadow Gradients (45-degree classic Breeze iconography style) -->
+    <linearGradient id="longShadowLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#31363b" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#31363b" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="longShadowDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0d0e" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0b0d0e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Breeze Light & Dark Surface Gradients -->
+    <linearGradient id="breezeLightBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fcfcfc"/>
+      <stop offset="100%" stop-color="#eff0f1"/>
+    </linearGradient>
+
+    <linearGradient id="breezeDarkBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2a2e32"/>
+      <stop offset="100%" stop-color="#232629"/>
+    </linearGradient>
+
+    <!-- Breeze Titlebar Gradients -->
+    <linearGradient id="breezeLightHeader" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#eff0f1"/>
+      <stop offset="100%" stop-color="#e3e5e7"/>
+    </linearGradient>
+
+    <linearGradient id="breezeDarkHeader" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#31363b"/>
+      <stop offset="100%" stop-color="#292d32"/>
+    </linearGradient>
+
+    <!-- Swatch Card Highlight -->
+    <linearGradient id="swatchSheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ==================== FAN OF BREEZE COLOR SWATCHES ==================== -->
+  <!-- Arranged in a 5-blade Pantone fan behind the Breeze window, using official KDE Breeze palette colors -->
+  <g filter="url(#swatchShadow)">
+    <!-- Blade 1 (Far Left, -32 deg): Noble Fir / Breeze Purple-Magenta -->
+    <g transform="translate(64, 62) rotate(-32)">
+      <rect x="-10" y="-46" width="20" height="46" rx="3" fill="#8e44ad"/>
+      <rect x="-10" y="-33" width="20" height="12" fill="#9b59b6"/>
+      <rect x="-10" y="-21" width="20" height="12" fill="#e056fd"/>
+      <rect x="-10" y="-46" width="20" height="46" rx="3" fill="url(#swatchSheen)"/>
+      <rect x="-9.5" y="-45.5" width="19" height="45" rx="2.5" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="0.8"/>
+    </g>
+
+    <!-- Blade 2 (Mid Left, -16 deg): Icon Green / Emerald -->
+    <g transform="translate(64, 62) rotate(-16)">
+      <rect x="-10" y="-48" width="20" height="48" rx="3" fill="#27ae60"/>
+      <rect x="-10" y="-35" width="20" height="12" fill="#2ecc71"/>
+      <rect x="-10" y="-23" width="20" height="12" fill="#1abc9c"/>
+      <rect x="-10" y="-48" width="20" height="48" rx="3" fill="url(#swatchSheen)"/>
+      <rect x="-9.5" y="-47.5" width="19" height="47" rx="2.5" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="0.8"/>
+    </g>
+
+    <!-- Blade 3 (Center, 0 deg): Breeze Warm Red / Orange / Neutral Yellow -->
+    <g transform="translate(64, 62) rotate(0)">
+      <rect x="-10" y="-49" width="20" height="49" rx="3" fill="#da4453"/>
+      <rect x="-10" y="-36" width="20" height="12" fill="#f67400"/>
+      <rect x="-10" y="-24" width="20" height="12" fill="#fdbc4b"/>
+      <rect x="-10" y="-49" width="20" height="49" rx="3" fill="url(#swatchSheen)"/>
+      <rect x="-9.5" y="-48.5" width="19" height="48" rx="2.5" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="0.8"/>
+    </g>
+
+    <!-- Blade 4 (Mid Right, +16 deg): Signature Plasma Blue (#3daee9) -->
+    <g transform="translate(64, 62) rotate(16)">
+      <rect x="-10" y="-48" width="20" height="48" rx="3" fill="#1d99f3"/>
+      <rect x="-10" y="-35" width="20" height="12" fill="#3daee9"/>
+      <rect x="-10" y="-23" width="20" height="12" fill="#7fdbff"/>
+      <rect x="-10" y="-48" width="20" height="48" rx="3" fill="url(#swatchSheen)"/>
+      <rect x="-9.5" y="-47.5" width="19" height="47" rx="2.5" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="0.8"/>
+    </g>
+
+    <!-- Blade 5 (Far Right, +32 deg): Coastal Fog / Slate Teal -->
+    <g transform="translate(64, 62) rotate(32)">
+      <rect x="-10" y="-46" width="20" height="46" rx="3" fill="#2980b9"/>
+      <rect x="-10" y="-33" width="20" height="12" fill="#54a0ff"/>
+      <rect x="-10" y="-21" width="20" height="12" fill="#7f8c8d"/>
+      <rect x="-10" y="-46" width="20" height="46" rx="3" fill="url(#swatchSheen)"/>
+      <rect x="-9.5" y="-45.5" width="19" height="45" rx="2.5" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="0.8"/>
+    </g>
+  </g>
+
+  <!-- ==================== BREEZE WINDOW CONTAINER ==================== -->
+  <!-- Base drop shadow + subtle 3D bottom lip typical of Breeze desktop icons -->
+  <g filter="url(#breezeShadow)">
+    <!-- Bottom 1.5px extrusion edge -->
+    <rect x="14" y="41.5" width="100" height="74" rx="5" ry="5" fill="#1b1e20"/>
+
+    <!-- Clipped Window Interior -->
+    <g clip-path="url(#windowClip)">
+      
+      <!-- ========== LEFT HALF: BREEZE LIGHT ========== -->
+      <g clip-path="url(#lightClip)">
+        <!-- Window Body -->
+        <rect x="14" y="40" width="50" height="74" fill="url(#breezeLightBg)"/>
+
+        <!-- Breeze 45-degree Geometric Fold / Diagonal Facet -->
+        <polygon points="14,54 64,54 14,104" fill="#e3e5e7" opacity="0.65"/>
+
+        <!-- Titlebar -->
+        <rect x="14" y="40" width="50" height="14" fill="url(#breezeLightHeader)"/>
+        <!-- Breeze Signature #3daee9 Active Window Titlebar Accent Line -->
+        <rect x="14" y="53" width="50" height="1.2" fill="#3daee9"/>
+
+        <!-- Breeze Left Titlebar Menu / Application Icon (3 horizontal bars / Breeze grid dot) -->
+        <g fill="#232629" opacity="0.75">
+          <rect x="19" y="44.5" width="7" height="1.1" rx="0.5"/>
+          <rect x="19" y="46.8" width="7" height="1.1" rx="0.5"/>
+          <rect x="19" y="49.1" width="7" height="1.1" rx="0.5"/>
+        </g>
+
+        <!-- Long 45-degree Breeze Icon Shadow from Sun -->
+        <polygon points="34,77 45,77 64,96 64,114 48,114 33,89" fill="url(#longShadowLight)"/>
+
+        <!-- Breeze Style Sun Icon (Crisp 1.5px geometric line + Breeze Neutral Yellow #fdbc4b) -->
+        <g transform="translate(39, 83)">
+          <!-- Outer soft glow ring -->
+          <circle cx="0" cy="0" r="10.5" fill="#fdbc4b" opacity="0.18"/>
+          <!-- Sun Core -->
+          <circle cx="0" cy="0" r="5.2" fill="#fdbc4b" stroke="#f67400" stroke-width="1.2"/>
+          <!-- Crisp 8 geometric rays (Breeze 1.5px stroke rounded caps) -->
+          <g stroke="#f67400" stroke-width="1.7" stroke-linecap="round">
+            <line x1="0" y1="-8.5" x2="0" y2="-10.8"/>
+            <line x1="0" y1="8.5" x2="0" y2="10.8"/>
+            <line x1="-8.5" y1="0" x2="-10.8" y2="0"/>
+            <line x1="8.5" y1="0" x2="10.8" y2="0"/>
+            <line x1="-6" y1="-6" x2="-7.6" y2="-7.6"/>
+            <line x1="6" y1="6" x2="7.6" y2="7.6"/>
+            <line x1="6" y1="-6" x2="7.6" y2="-7.6"/>
+            <line x1="-6" y1="6" x2="-7.6" y2="7.6"/>
+          </g>
+        </g>
+      </g>
+
+      <!-- ========== RIGHT HALF: BREEZE DARK ========== -->
+      <g clip-path="url(#darkClip)">
+        <!-- Window Body -->
+        <rect x="64" y="40" width="50" height="74" fill="url(#breezeDarkBg)"/>
+
+        <!-- Breeze 45-degree Geometric Fold / Diagonal Facet -->
+        <polygon points="64,54 114,54 64,104" fill="#31363b" opacity="0.55"/>
+
+        <!-- Titlebar -->
+        <rect x="64" y="40" width="50" height="14" fill="url(#breezeDarkHeader)"/>
+        <!-- Breeze Signature #3daee9 Active Window Titlebar Accent Line -->
+        <rect x="64" y="53" width="50" height="1.2" fill="#3daee9"/>
+
+        <!-- Authentic KDE Breeze Right Titlebar Window Controls (Minimize, Maximize, Close) -->
+        <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+          <!-- Minimize (Down Chevron - Breeze signature) -->
+          <polyline points="86.5,46 89,48.5 91.5,46" stroke="#eff0f1" stroke-width="1.2" opacity="0.8"/>
+          <!-- Maximize (Up Chevron - Breeze signature) -->
+          <polyline points="95.5,48.5 98,46 100.5,48.5" stroke="#eff0f1" stroke-width="1.2" opacity="0.8"/>
+          <!-- Close Button (Red subtle circle hover state + crisp X) -->
+          <circle cx="107" cy="47" r="4.2" fill="#da4453" opacity="0.85"/>
+          <path d="M105.3,45.3 L108.7,48.7 M108.7,45.3 L105.3,48.7" stroke="#fcfcfc" stroke-width="1.2"/>
+        </g>
+
+        <!-- Long 45-degree Breeze Icon Shadow from Moon -->
+        <polygon points="84,76 95,78 114,97 114,114 96,114 82,90" fill="url(#longShadowDark)"/>
+
+        <!-- Breeze Style Crescent Moon Icon (Plasma Blue #3daee9) -->
+        <g transform="translate(89, 83)">
+          <!-- Soft Plasma Blue Glow -->
+          <circle cx="0" cy="0" r="10.5" fill="#3daee9" opacity="0.14"/>
+          <!-- Crescent Path -->
+          <path d="M 2.2,-8.8 A 9.2,9.2 0 1,0 8.8,4.2 A 7.2,7.2 0 1,1 2.2,-8.8 Z"
+                fill="#3daee9" stroke="#7fdbff" stroke-width="0.9" stroke-linejoin="round"/>
+          <!-- Small Breeze geometric star sparkle -->
+          <path d="M 5.5,-5.5 L 6.2,-3.8 L 7.9,-3.1 L 6.2,-2.4 L 5.5,-0.7 L 4.8,-2.4 L 3.1,-3.1 L 4.8,-3.8 Z"
+                fill="#7fdbff"/>
+        </g>
+      </g>
+
+      <!-- Center Split Divider (Crisp 1px Breeze separator) -->
+      <line x1="64" y1="40" x2="64" y2="114" stroke="#1b1e20" stroke-width="1" opacity="0.6"/>
+      <line x1="64.8" y1="40" x2="64.8" y2="114" stroke="#ffffff" stroke-width="0.6" opacity="0.15"/>
+
+    </g>
+
+    <!-- Outer 1px Breeze Window Frame Border & Top Inner Highlight -->
+    <rect x="14.5" y="40.5" width="99" height="73" rx="4.5" ry="4.5" fill="none" stroke="#1d1f21" stroke-opacity="0.45" stroke-width="1"/>
+    <path d="M 19,41.2 L 109,41.2" stroke="#ffffff" stroke-opacity="0.45" stroke-width="0.8" stroke-linecap="round"/>
+  </g>
+</svg>

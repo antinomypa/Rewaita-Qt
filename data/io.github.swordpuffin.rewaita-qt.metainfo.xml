@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.swordpuffin.rewaita-qt</id>
+  <name>Rewaita Qt</name>
+  <summary>Theme GTK4 apps on Plasma</summary>
+
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+
+  <description>
+    <p>
+      Rewaita Qt applies the Rewaita color themes to GTK4 applications on
+      KDE Plasma. It generates a stylesheet in ~/.config/gtk-4.0/gtk.css,
+      so GTK4 apps match the chosen palette while Plasma and Qt applications
+      keep their own theme.
+    </p>
+    <p>Features:</p>
+    <ul>
+      <li>Light and dark theme collections with color preview cards</li>
+      <li>Accent color and GTK4 extra options</li>
+      <li>Optional GTK3 theme generation</li>
+      <li>Follows the desktop light/dark setting through the XDG portal</li>
+      <li>Optional run in background and start at login</li>
+    </ul>
+  </description>
+
+  <launchable type="desktop-id">io.github.swordpuffin.rewaita-qt.desktop</launchable>
+  <icon type="stock">io.github.swordpuffin.rewaita-qt</icon>
+
+  <developer id="io.github.swordpuffin">
+    <name>Nathan Perlman</name>
+  </developer>
+
+  <url type="homepage">https://github.com/SwordPuffin/Rewaita</url>
+  <url type="bugtracker">https://github.com/SwordPuffin/Rewaita/issues</url>
+
+  <categories>
+    <category>Utility</category>
+  </categories>
+
+  <keywords>
+    <keyword>gtk</keyword>
+    <keyword>theme</keyword>
+    <keyword>plasma</keyword>
+    <keyword>kde</keyword>
+    <keyword>adwaita</keyword>
+  </keywords>
+
+  <content_rating type="oars-1.1"/>
+
+  <releases>
+    <release version="0.1.0" date="2026-12-01">
+      <description>
+        <p>Initial Qt/Plasma port.</p>
+      </description>
+    </release>
+  </releases>
+</component>

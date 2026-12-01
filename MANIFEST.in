@@ -1,0 +1,5 @@
+include COPYING
+include README.md
+include requirements.txt
+recursive-include rewaita_qt/data *.css *.xml *.svg
+recursive-include data *.desktop *.svg
