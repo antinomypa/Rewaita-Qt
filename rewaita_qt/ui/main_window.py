@@ -25,6 +25,7 @@ from ..desktop import set_autostart
 from ..paths import CONFIG_HOME, ICON_PATH, IS_FLATPAK
 from ..qt_palette import apply_kde_palette
 from ..themes import find_theme
+from .custom_page import CustomPage
 from .fine_tune_page import FineTunePage
 from .theme_page import ThemePage
 
@@ -77,6 +78,9 @@ class MainWindow(QWidget):
         self.theme_page.reapply_requested.connect(self.apply_current)
         self.theme_page.window_control_changed.connect(self.set_window_control)
         self.tabs.addTab(self._scroll(self.theme_page), "Theming")
+
+        self.custom_page = CustomPage(self, self)
+        self.tabs.addTab(self._scroll(self.custom_page), "Custom")
 
         self.fine_tune = FineTunePage(self.prefs, self)
         self.fine_tune.changed.connect(self.on_options_changed)
@@ -268,7 +272,7 @@ class MainWindow(QWidget):
         self.show_status(f"Desktop switched to {mode} mode; applying {mode} theme")
         self.apply_current(announce=False)
 
-    def reload_now(self) -> None:
+    def reload_now(self, *_args) -> None:
         _ok, message = engine.hot_reload()
         self.show_status(message)
 
@@ -286,7 +290,7 @@ class MainWindow(QWidget):
     # Window / tray lifecycle
     # ------------------------------------------------------------------
 
-    def show_normal(self) -> None:
+    def show_normal(self, *_args) -> None:
         self.show()
         self.setWindowState(
             (self.windowState() & ~Qt.WindowState.WindowMinimized)
@@ -295,7 +299,7 @@ class MainWindow(QWidget):
         self.raise_()
         self.activateWindow()
 
-    def quit_app(self) -> None:
+    def quit_app(self, *_args) -> None:
         self._force_quit = True
         QApplication.quit()
 

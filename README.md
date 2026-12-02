@@ -30,6 +30,10 @@ Original project:
 ## Features
 
 - Light and dark theme collections with color preview cards
+- Built-in custom theme editor:
+  - color pickers for main, success, destructive, warning, interface and named colors
+  - extra CSS editor
+  - create new themes or edit existing light/dark themes
 - GTK4 theme generation:
   - `~/.config/gtk-4.0/gtk.css`
   - `~/.config/gtk-4.0/rewaita.css`
@@ -73,6 +77,8 @@ Original project:
 - Rewaita theme library and color-variable parsing
 - GTK4 CSS generation and persistent user override file
 - Optional GTK3 generation
+- Built-in custom theme editor (color palette + extra CSS)
+- Editing existing light and dark themes
 - Window button styles
 - Accent selection
 - Transparency, borders, sharp corners, accent tabs and blur options
@@ -86,11 +92,10 @@ Original project:
 | --- | --- |
 | GNOME Shell theme generation and extension restart | Removed |
 | Cinnamon theme generation | Removed |
-| Built-in custom theme editor | Removed |
 | Wallpaper tinting / generating a theme from an image | Removed |
 | Firefox `userChrome.css` theme | Removed |
 | GNOME top panel options: dark panel, transparent panel, no pills, light overview text | Removed |
-| Theme delete / edit actions | Removed |
+| Theme delete action | Removed |
 | In-app live preview of the GTK theme | Replaced by color preview cards |
 
 The Qt application cannot apply GTK CSS to its own widgets, so the original "the app previews the selected GTK theme inside itself" behavior is intentionally replaced by the theme cards and their color swatches.
@@ -292,6 +297,38 @@ desktop color scheme.
 
 ---
 
+## Custom Themes
+
+The **Custom** tab contains the Qt port of the original Rewaita theme editor.
+
+- Choose a color for the main, success, destructive, warning, interface and
+  named palette slots.
+- Pick whether the theme targets light or dark mode.
+- Add extra CSS rules in the editor.
+- Load an existing light or dark theme from the **Edit existing** dropdown to
+  edit it, or use **New Theme** to start from the defaults.
+- **Save Theme** writes a normal Rewaita CSS file and refreshes the theme cards
+  on the Theming tab immediately.
+
+Theme names are required. Custom themes are saved as:
+
+```text
+~/.local/share/rewaita-qt/themes/light/<name>.css
+~/.local/share/rewaita-qt/themes/dark/<name>.css
+```
+
+In the Flatpak, the same directory is inside the sandbox:
+
+```text
+~/.var/app/io.github.antinomypa.rewaita-qt/data/rewaita-qt/themes/
+```
+
+**Open Save Folder** opens the themes directory. Saving with the same name as a
+bundled theme creates a user override instead of modifying the packaged theme
+asset.
+
+---
+
 ## Hot Reload
 
 Hot reload is experimental.
@@ -379,13 +416,14 @@ rewaita-qt/
 │   ├── data/
 │   │   ├── themes/light|dark/    # bundled themes
 │   │   ├── themes/window-controls/
-│   │   ├── templates/            # gtk3 template / GtkSourceView scheme
+│   │   ├── templates/            # gtk3 / GtkSourceView / custom theme templates
 │   │   └── icons/
 │   └── ui/
 │       ├── main_window.py
 │       ├── theme_page.py
 │       ├── theme_card.py
 │       ├── flow_layout.py
+│       ├── custom_page.py
 │       ├── accent_box.py
 │       ├── options_box.py
 │       ├── fine_tune_page.py

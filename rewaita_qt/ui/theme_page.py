@@ -64,17 +64,21 @@ class ThemePage(QWidget):
         top.setSpacing(8)
 
         wiki = QPushButton("Wiki", self)
-        wiki.clicked.connect(lambda: QDesktopServices.openUrl(QUrl(WIKI_URL)))
+        wiki.clicked.connect(
+            lambda _checked=False: QDesktopServices.openUrl(QUrl(WIKI_URL))
+        )
         top.addWidget(wiki)
 
         refresh = QPushButton("Refresh Themes", self)
         refresh.setToolTip("Re-scan the theme folders for new .css files.")
-        refresh.clicked.connect(self.reload_themes)
+        refresh.clicked.connect(lambda _checked=False: self.reload_themes())
         top.addWidget(refresh)
 
         open_config = QPushButton("Open GTK4 Config Folder", self)
         open_config.setToolTip(f"Open {GTK4_CONFIG_DIR}")
-        open_config.clicked.connect(lambda: open_path(GTK4_CONFIG_DIR))
+        open_config.clicked.connect(
+            lambda _checked=False: open_path(GTK4_CONFIG_DIR)
+        )
         top.addWidget(open_config)
 
         reapply = QPushButton("Re-apply Current Theme", self)
@@ -82,7 +86,9 @@ class ThemePage(QWidget):
             "Write gtk.css again. Useful if another GTK configuration tool "
             "overwrote it."
         )
-        reapply.clicked.connect(self.reapply_requested.emit)
+        reapply.clicked.connect(
+            lambda _checked=False: self.reapply_requested.emit()
+        )
         top.addWidget(reapply)
 
         top.addStretch()
@@ -129,7 +135,9 @@ class ThemePage(QWidget):
         reset = QToolButton(self)
         reset.setText("Reset")
         reset.setToolTip(f"Reset the {theme_type} theme to the GTK default")
-        reset.clicked.connect(lambda: self.reset_requested.emit(theme_type))
+        reset.clicked.connect(
+            lambda _checked=False, t=theme_type: self.reset_requested.emit(t)
+        )
         header.addWidget(reset)
 
         toggle = QToolButton(self)
